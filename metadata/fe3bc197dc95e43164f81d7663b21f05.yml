@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=https://byrdocs.org/schema/test.yaml
+type: test
+id: fe3bc197dc95e43164f81d7663b21f05
+url: https://byrdocs.org/files/fe3bc197dc95e43164f81d7663b21f05.pdf
+data:
+  college:
+    - 信息与通信工程学院
+    - 电子工程学院
+    - 集成电路学院
+    - 网络空间安全学院
+  course:
+    type: 本科
+    name: 工科数学分析（上）
+  time:
+    start: "2026"
+    end: "2027"
+    semester: First
+    stage: 期中
+  filetype: pdf
+  content:
+    - 原题
+    - 答案
