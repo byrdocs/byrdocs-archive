@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=https://byrdocs.org/schema/test.yaml
+type: test
+id: 0c33ccf2f4e612d85e60fb32fba443aa
+url: https://byrdocs.org/files/0c33ccf2f4e612d85e60fb32fba443aa.pdf
+data:
+  college:
+    - 计算机学院（国家示范性软件学院）
+    - 人工智能学院
+    - 未来学院
+  course:
+    type: 本科
+    name: 数学分析（上）
+  time:
+    start: '2026'
+    end: '2027'
+    semester: First
+    stage: 期中
+  filetype: pdf
+  content:
+    - 原题
+    - 答案
