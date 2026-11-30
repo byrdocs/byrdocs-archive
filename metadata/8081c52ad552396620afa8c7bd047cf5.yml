@@ -1,0 +1,23 @@
+# yaml-language-server: $schema=https://byrdocs.org/schema/test.yaml
+
+id: 8081c52ad552396620afa8c7bd047cf5
+url: https://byrdocs.org/files/8081c52ad552396620afa8c7bd047cf5.pdf
+type: test
+data:
+  college:
+    - 经济管理学院
+    - 智能工程与自动化学院
+    - 信息与通信工程学院
+    - 数字媒体与设计艺术学院
+  course:
+    name: 高等数学A（上）
+    type: 本科
+  time:
+    start: "2026"
+    end: "2027"
+    semester: First
+    stage: 期中
+  filetype: pdf
+  content:
+    - 原题
+    - 答案
