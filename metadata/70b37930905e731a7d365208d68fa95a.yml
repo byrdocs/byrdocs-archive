@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=https://byrdocs.org/schema/book.yaml
+
+id: 70b37930905e731a7d365208d68fa95a
+url: https://byrdocs.org/files/70b37930905e731a7d365208d68fa95a.pdf
+type: book
+data:
+  title: 概率论与随机过程
+  authors:
+    - 周清
+    - 张丽华
+  edition: "1"
+  publisher: 北京邮电大学出版社
+  publish_year: "2023"
+  isbn:
+    - 978-7-5635-6937-3
+  filetype: pdf
