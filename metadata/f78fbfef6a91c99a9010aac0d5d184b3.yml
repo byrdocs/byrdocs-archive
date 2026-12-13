@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=https://byrdocs.org/schema/test.yaml
+
+id: f78fbfef6a91c99a9010aac0d5d184b3
+url: https://byrdocs.org/files/f78fbfef6a91c99a9010aac0d5d184b3.pdf
+type: test
+data:
+  course:
+    name: 概率论与数理统计
+  time:
+    start: '2021'
+    end: '2022'
+    semester: First
+    stage: 期末
+  filetype: pdf
+  content:
+    - 原题
+    - 答案
