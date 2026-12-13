@@ -1,14 +1,15 @@
 # yaml-language-server: $schema=https://byrdocs.org/schema/test.yaml
 
-id: 154a930358251fe7bf774dd194bd9a00
-url: https://byrdocs.org/files/154a930358251fe7bf774dd194bd9a00.pdf
+id: 5db0c74755f4a06880c0dc8dd2d638ac
+url: https://byrdocs.org/files/5db0c74755f4a06880c0dc8dd2d638ac.pdf
 type: test
 data:
   college:
-  - 人工智能学院
-  - 自动化学院
-  - 信息与通信工程学院
+    - 人工智能学院
+    - 自动化学院
+    - 信息与通信工程学院
   course:
+    type: 本科
     name: 概率论与数理统计
   time:
     start: '2023'
@@ -17,4 +18,5 @@ data:
     stage: 期末
   filetype: pdf
   content:
-  - 原题
+    - 原题
+    - 答案
