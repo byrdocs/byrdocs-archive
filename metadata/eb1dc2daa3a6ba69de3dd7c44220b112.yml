@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=https://byrdocs.org/schema/test.yaml
+
+id: eb1dc2daa3a6ba69de3dd7c44220b112
+url: https://byrdocs.org/files/eb1dc2daa3a6ba69de3dd7c44220b112.pdf
+type: test
+data:
+  college:
+    - 网络空间安全学院
+  course:
+    name: 编码理论
+    type: 研究生
+  time:
+    start: "2025"
+    end: "2026"
+    semester: First
+    stage: 期末
+  filetype: pdf
+  content:
+    - 原题
