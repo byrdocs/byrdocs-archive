@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=https://byrdocs.org/schema/test.yaml
+
+id: fcaf669c05df84dd60d8b0ea0c82c1e4
+url: https://byrdocs.org/files/fcaf669c05df84dd60d8b0ea0c82c1e4.pdf
+type: test
+data:
+  course:
+    type: 本科
+    name: 算法设计与分析
+  time:
+    start: '2019'
+    end: '2020'
+    semester: First
+    stage: 期末
+  filetype: pdf
+  content:
+    - 原题
