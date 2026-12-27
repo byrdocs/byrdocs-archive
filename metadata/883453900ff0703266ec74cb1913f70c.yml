@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=https://byrdocs.org/schema/test.yaml
+
+id: 883453900ff0703266ec74cb1913f70c
+url: https://byrdocs.org/files/883453900ff0703266ec74cb1913f70c.pdf
+type: test
+data:
+  college:
+    - 网络空间安全学院
+  course:
+    type: 本科
+    name: 数字逻辑与数字系统
+  time:
+    start: '2021'
+    end: '2022'
+    semester: Second
+    stage: 期末
+  filetype: pdf
+  content:
+    - 原题
