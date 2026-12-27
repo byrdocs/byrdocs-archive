@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=https://byrdocs.org/schema/test.yaml
+
+id: 079b7af9d030c9f74d2197c626ecf96f
+url: https://byrdocs.org/files/079b7af9d030c9f74d2197c626ecf96f.pdf
+type: test
+data:
+  college:
+    - 网络空间安全学院
+  course:
+    type: 本科
+    name: 信息安全数学基础
+  time:
+    start: '2021'
+    end: '2022'
+    semester: First
+    stage: 期末
+  filetype: pdf
+  content:
+    - 原题
+    - 答案
