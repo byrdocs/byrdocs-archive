@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=https://byrdocs.org/schema/test.yaml
+
+id: 68386a9cbe44567f0179faf18848a689
+url: https://byrdocs.org/files/68386a9cbe44567f0179faf18848a689.pdf
+type: test
+data:
+  college:
+    - 北京邮电大学玛丽女王海南学院
+  course:
+    name: 机器学习原理
+    type: 本科
+  time:
+    start: "2025"
+    end: "2026"
+    semester: First
+    stage: 期末
+  filetype: pdf
+  content:
+    - 原题
