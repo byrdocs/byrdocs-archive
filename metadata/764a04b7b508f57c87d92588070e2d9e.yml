@@ -1,17 +1,17 @@
 # yaml-language-server: $schema=https://byrdocs.org/schema/test.yaml
 
-id: c8d8cd96b1ffd57f991c5a33734341b1
-url: https://byrdocs.org/files/c8d8cd96b1ffd57f991c5a33734341b1.pdf
+id: 764a04b7b508f57c87d92588070e2d9e
+url: https://byrdocs.org/files/764a04b7b508f57c87d92588070e2d9e.pdf
 type: test
 data:
   college:
     - 网络空间安全学院
   course:
-    name: 大数据安全
     type: 本科
+    name: 大数据安全
   time:
-    start: "2021"
-    end: "2022"
+    start: '2021'
+    end: '2022'
     semester: First
     stage: 期末
   filetype: pdf
