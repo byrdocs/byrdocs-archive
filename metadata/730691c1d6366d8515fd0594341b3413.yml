@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=https://byrdocs.org/schema/test.yaml
+
+id: 730691c1d6366d8515fd0594341b3413
+url: https://byrdocs.org/files/730691c1d6366d8515fd0594341b3413.pdf
+type: test
+data:
+  college:
+    - 网络空间安全学院
+  course:
+    type: 本科
+    name: 软件安全
+  time:
+    start: '2021'
+    end: '2022'
+    semester: First
+    stage: 期末
+  filetype: pdf
+  content:
+    - 原题
