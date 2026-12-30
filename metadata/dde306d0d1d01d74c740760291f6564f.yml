@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=https://byrdocs.org/schema/test.yaml
+
+id: dde306d0d1d01d74c740760291f6564f
+url: https://byrdocs.org/files/dde306d0d1d01d74c740760291f6564f.pdf
+type: test
+data:
+  college:
+    - 电子工程学院
+  course:
+    name: 通信原理
+    type: 本科
+  time:
+    start: "2025"
+    end: "2026"
+    semester: First
+    stage: 期末
+  filetype: pdf
+  content:
+    - 原题
