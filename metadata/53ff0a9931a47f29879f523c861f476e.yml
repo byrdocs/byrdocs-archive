@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=https://byrdocs.org/schema/test.yaml
+
+id: 53ff0a9931a47f29879f523c861f476e
+url: https://byrdocs.org/files/53ff0a9931a47f29879f523c861f476e.pdf
+type: test
+data:
+  college:
+    - 计算机学院（国家示范性软件学院）
+  course:
+    name: 数据库系统原理
+    type: 本科
+  time:
+    start: "2026"
+    end: "2027"
+    semester: First
+    stage: 期中
+  filetype: pdf
+  content:
+    - 原题
+    - 答案
